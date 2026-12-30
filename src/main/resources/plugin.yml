@@ -1,9 +1,10 @@
 name: BafuLegend
 version: '1.0'
+author: yoka
 main: bafu.BafuLegend
 api-version: '1.21'
 commands:
-  bafu:
+  lg:
     description: Ambil senjata legend
     usage: "/lg <tongkat|busur|darah|sabit|tengkorak|kapak|all> [player]"
     permission: bafu.give
