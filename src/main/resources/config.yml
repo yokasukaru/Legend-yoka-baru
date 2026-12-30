@@ -1,0 +1,7 @@
+# damage (1 hati = 2) dan cooldown (detik)
+tongkat:   { damage: 8,  cooldown: 6, cooldown2: 20 }
+busur:     { damage: 9,  cooldown: 3, cooldown2: 15 }
+darah:     { damage: 10, cooldown: 6, cooldown2: 20 }
+sabit:     { damage: 9,  cooldown: 7, cooldown2: 22 }
+tengkorak: { damage: 12, cooldown: 8, cooldown2: 25 }
+kapak:     { damage: 11, cooldown: 8, cooldown2: 25 }
